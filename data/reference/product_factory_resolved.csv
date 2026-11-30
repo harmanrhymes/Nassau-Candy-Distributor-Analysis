@@ -1,0 +1,16 @@
+product_id,product_name,division,reference_division,factory,rows
+CHO-FUD-51000,Wonka Bar - Fudge Mallows,Chocolate,Chocolate,Lot's O' Nuts,1818
+CHO-MIL-31000,Wonka Bar - Milk Chocolate,Chocolate,Chocolate,Wicked Choccy's,2137
+CHO-NUT-13000,Wonka Bar - Nutty Crunch Surprise,Chocolate,Chocolate,Lot's O' Nuts,1810
+CHO-SCR-58000,Wonka Bar -Scrumdiddlyumptious,Chocolate,Chocolate,Lot's O' Nuts,2064
+CHO-TRI-54000,Wonka Bar - Triple Dazzle Caramel,Chocolate,Chocolate,Wicked Choccy's,2015
+OTH-FIZ-56000,Fizzy Lifting Drinks,Sugar,Other,Sugar Shack,6
+OTH-GUM-21000,Wonka Gum,Other,Other,Secret Factory,120
+OTH-KAZ-38000,Kazookles,Other,Other,The Other Factory,96
+OTH-LIC-15000,Lickable Wallpaper,Other,Other,Secret Factory,94
+SUG-EVE-47000,Everlasting Gobstopper,Sugar,Sugar,Secret Factory,3
+SUG-FUN-75000,Fun Dip,Sugar,Sugar,Sugar Shack,3
+SUG-HAI-55000,Hair Toffee,Sugar,Sugar,The Other Factory,4
+SUG-LAF-25000,Laffy Taffy,Sugar,Sugar,Sugar Shack,10
+SUG-NER-92000,Nerds,Sugar,Sugar,Sugar Shack,4
+SUG-SWE-91000,SweeTARTS,Sugar,Sugar,Sugar Shack,10

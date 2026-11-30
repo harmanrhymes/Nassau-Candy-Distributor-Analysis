@@ -34,7 +34,9 @@ RECONCILIATION_TOL = 0.01      # currency units: |Sales - Cost - Gross Profit|
 UNIT_ECONOMICS_TOL = 1e-6      # currency units per unit: price/cost "constant" test
 MARGIN_TOL_PP = 1e-6           # percentage points
 
-# Proposed (pending approval, see DECISION_LOG.md)
+# Approved analytical assumptions (DECISION_LOG.md D-07, D-08, D-22)
 MIN_PERIODS_FOR_VOLATILITY = 6
 RISK_THRESHOLDS_PCT = {"critical": 15.0, "high": 30.0}  # moderate = 30% to benchmark
 PARETO_THRESHOLD = 0.80
+MATERIAL_MARGIN_GAP_PP = 5.0     # cost review only if margin is >= 5 pp below benchmark (D-22)
+MIN_RECORDS_FOR_REVIEW = 30      # fewer rows -> "Insufficient evidence - monitor" (D-22)

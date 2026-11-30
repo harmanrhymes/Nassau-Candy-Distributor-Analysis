@@ -1,0 +1,166 @@
+{
+  "raw_sha256": "6ae9208e77ce410e90073b19813d29f89853ce9f3cce43d41f9643781696e94f",
+  "company": {
+    "revenue": 141783.63,
+    "cost": 48340.83,
+    "gross_profit": 93442.79999999999,
+    "units": 38654.0,
+    "records": 10194.0,
+    "gross_margin_pct": 65.90521063679917,
+    "gross_profit_per_unit": 2.4174160500853725,
+    "avg_selling_price": 3.6680196098721995,
+    "cost_per_unit": 1.2506035597868268,
+    "cost_to_revenue_pct": 34.09478936320082,
+    "price_to_cost_ratio": 2.9329994954575667,
+    "products": 15,
+    "order_id_keys": 8549,
+    "customer_ids": 5044,
+    "gp_check_sales_minus_cost": 93442.8
+  },
+  "yearly": [
+    {
+      "order_year": 2024,
+      "revenue": 57956.2,
+      "cost": 19804.769999999997,
+      "gross_profit": 38151.43,
+      "units": 15899,
+      "records": 4181,
+      "gross_margin_pct": 65.82803910539339,
+      "gross_profit_per_unit": 2.3996119252783195,
+      "avg_selling_price": 3.6452732876281524,
+      "cost_per_unit": 1.2456613623498332,
+      "cost_to_revenue_pct": 34.17196089460661,
+      "price_to_cost_ratio": 2.9263758175429455
+    },
+    {
+      "order_year": 2025,
+      "revenue": 83827.43000000001,
+      "cost": 28536.059999999998,
+      "gross_profit": 55291.369999999995,
+      "units": 22755,
+      "records": 6013,
+      "gross_margin_pct": 65.95856511406825,
+      "gross_profit_per_unit": 2.429855855855856,
+      "avg_selling_price": 3.6839125466930347,
+      "cost_per_unit": 1.2540566908371786,
+      "cost_to_revenue_pct": 34.04143488593172,
+      "price_to_cost_ratio": 2.937596500708227
+    }
+  ],
+  "mix_rate_2025_vs_2024": {
+    "margin_0_pct": 65.82803910539339,
+    "margin_1_pct": 65.95856511406828,
+    "actual_change_pp": 0.1305260086748916,
+    "mix_effect_pp": 0.13052600867489517,
+    "rate_effect_pp": 2.0338166447393507e-15,
+    "reconciliation_error_pp": 5.578870698741412e-15
+  },
+  "concentration_products": {
+    "revenue": {
+      "level": "product_name",
+      "items": 15,
+      "items_to_reach_threshold": 5,
+      "pct_of_items": 33.333333333333336,
+      "cumulative_pct_at_cutoff": 92.88300772099005,
+      "items_in_set": "Wonka Bar - Triple Dazzle Caramel; Wonka Bar -Scrumdiddlyumptious; Wonka Bar - Milk Chocolate; Wonka Bar - Fudge Mallows; Wonka Bar - Nutty Crunch Surprise",
+      "top1_share_pct": 20.090471657412067,
+      "top3_share_pct": 58.700394396729706,
+      "top5_share_pct": 92.88300772099005,
+      "hhi": 0.17655491333346435,
+      "hhi_points": 1765.5491333346436,
+      "equal_share_hhi": 0.06666666666666667,
+      "effective_number": 5.663960187339965
+    },
+    "gross_profit": {
+      "level": "product_name",
+      "items": 15,
+      "items_to_reach_threshold": 5,
+      "pct_of_items": 33.333333333333336,
+      "cumulative_pct_at_cutoff": 95.05774655725214,
+      "items_in_set": "Wonka Bar -Scrumdiddlyumptious; Wonka Bar - Triple Dazzle Caramel; Wonka Bar - Milk Chocolate; Wonka Bar - Nutty Crunch Surprise; Wonka Bar - Fudge Mallows",
+      "top1_share_pct": 20.715881801487114,
+      "top3_share_pct": 59.29945378349109,
+      "top5_share_pct": 95.05774655725214,
+      "hhi": 0.1831460817568736,
+      "hhi_points": 1831.460817568736,
+      "equal_share_hhi": 0.06666666666666667,
+      "effective_number": 5.460122271834894
+    },
+    "units": {
+      "level": "product_name",
+      "items": 15,
+      "items_to_reach_threshold": 5,
+      "pct_of_items": 33.333333333333336,
+      "cumulative_pct_at_cutoff": 96.43245201014125,
+      "items_in_set": "Wonka Bar - Milk Chocolate; Wonka Bar -Scrumdiddlyumptious; Wonka Bar - Triple Dazzle Caramel; Wonka Bar - Fudge Mallows; Wonka Bar - Nutty Crunch Surprise",
+      "top1_share_pct": 21.3871785584933,
+      "top3_share_pct": 61.07000569151964,
+      "top5_share_pct": 96.43245201014125,
+      "hhi": 0.18736903781781444,
+      "hhi_points": 1873.6903781781443,
+      "equal_share_hhi": 0.06666666666666667,
+      "effective_number": 5.337061083551784
+    },
+    "cost": {
+      "level": "product_name",
+      "items": 15,
+      "items_to_reach_threshold": 5,
+      "pct_of_items": 33.333333333333336,
+      "cumulative_pct_at_cutoff": 88.67923864774352,
+      "items_in_set": "Wonka Bar - Triple Dazzle Caramel; Wonka Bar - Milk Chocolate; Wonka Bar -Scrumdiddlyumptious; Wonka Bar - Fudge Mallows; Wonka Bar - Nutty Crunch Surprise",
+      "top1_share_pct": 20.427452321360636,
+      "top3_share_pct": 57.54241290437089,
+      "top5_share_pct": 88.67923864774352,
+      "hhi": 0.1669400146384946,
+      "hhi_points": 1669.4001463849459,
+      "equal_share_hhi": 0.06666666666666667,
+      "effective_number": 5.99017558591618
+    }
+  },
+  "basket": {
+    "customer_ids": 5044,
+    "top10pct_ids_gp_share_pct": 31.106099132303395,
+    "ids_for_80pct_gp": 2537
+  },
+  "checks": {
+    "raw_file_unchanged": true,
+    "row_count_preserved": true,
+    "row_ids_unique": true,
+    "gp_equals_sales_minus_cost": true,
+    "products_reconcile": true,
+    "divisions_reconcile": true,
+    "factories_reconcile": true,
+    "fact_table_reconciles": true,
+    "mix_rate_reconciles": true,
+    "monthly_mix_rate_reconciles": true,
+    "all_prices_constant": true,
+    "all_unit_costs_constant": true
+  },
+  "yoy_2025_vs_2024": {
+    "revenue": 44.63927931782969,
+    "gross_profit": 44.92607485486126,
+    "units": 43.12220894395874,
+    "cost": 44.08680333071277
+  },
+  "yoy_margin_change_pp": 0.1305260086748632,
+  "monthly_max_abs_margin_change_pp": 1.9178907451259386,
+  "monthly_max_abs_rate_effect_pp": 4.474334659587469e-15,
+  "duplicates": {
+    "excess_rows": 313,
+    "rows_in_groups": 620,
+    "excess_sales": 3499.51,
+    "excess_gp": 2366.3900000000003,
+    "gp_rank_changes": 0,
+    "revenue_rank_changes": 0,
+    "margin_excl_pct": 65.86179960504502
+  },
+  "mix_shift_20pct": {
+    "revenue": 141783.63,
+    "scn_revenue": 141783.63,
+    "gross_profit": 93442.79999999999,
+    "scn_gross_profit": 93895.48425147343,
+    "gross_profit_change": 452.68425147344533,
+    "margin_pct": 65.90521063679917,
+    "scn_margin_pct": 66.22448885775701
+  }
+}

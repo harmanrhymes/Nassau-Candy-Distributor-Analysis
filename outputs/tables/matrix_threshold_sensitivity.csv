@@ -1,0 +1,16 @@
+product_id,product_name,revenue,gross_margin_pct,median revenue / weighted margin (primary),mean revenue / weighted margin,median revenue / median product margin,mean revenue / unweighted mean margin,classification_changes
+CHO-SCR-58000,Wonka Bar -Scrumdiddlyumptious,27874.8,69.44444444444444,High revenue / high margin,High revenue / high margin,High revenue / high margin,High revenue / high margin,False
+CHO-TRI-54000,Wonka Bar - Triple Dazzle Caramel,28485.0,65.33333333333333,High revenue / low margin,High revenue / low margin,High revenue / high margin,High revenue / high margin,True
+CHO-MIL-31000,Wonka Bar - Milk Chocolate,26867.75,64.92307692307692,High revenue / low margin,High revenue / low margin,High revenue / high margin,High revenue / high margin,True
+CHO-NUT-13000,Wonka Bar - Nutty Crunch Surprise,23574.95,71.34670487106017,High revenue / high margin,High revenue / high margin,High revenue / high margin,High revenue / high margin,False
+CHO-FUD-51000,Wonka Bar - Fudge Mallows,24890.4,66.66666666666666,High revenue / high margin,High revenue / high margin,High revenue / high margin,High revenue / high margin,False
+OTH-LIC-15000,Lickable Wallpaper,7860.0,50.0,High revenue / low margin,Low revenue / low margin,High revenue / low margin,Low revenue / low margin,True
+OTH-GUM-21000,Wonka Gum,597.5,52.0,Low revenue / low margin,Low revenue / low margin,Low revenue / low margin,Low revenue / low margin,False
+SUG-EVE-47000,Everlasting Gobstopper,130.0,80.0,Low revenue / high margin,Low revenue / high margin,Low revenue / high margin,Low revenue / high margin,False
+OTH-KAZ-38000,Kazookles,1205.75,7.6923076923076925,High revenue / low margin,Low revenue / low margin,High revenue / low margin,Low revenue / low margin,True
+SUG-HAI-55000,Hair Toffee,76.5,77.77777777777779,Low revenue / high margin,Low revenue / high margin,Low revenue / high margin,Low revenue / high margin,False
+OTH-FIZ-56000,Fizzy Lifting Drinks,78.75,60.0,Low revenue / low margin,Low revenue / low margin,Low revenue / low margin,Low revenue / high margin,True
+SUG-LAF-25000,Laffy Taffy,53.73,62.31155778894474,Low revenue / low margin,Low revenue / low margin,Low revenue / high margin,Low revenue / high margin,True
+SUG-SWE-91000,SweeTARTS,61.5,46.666666666666664,Low revenue / low margin,Low revenue / low margin,Low revenue / low margin,Low revenue / low margin,False
+SUG-NER-92000,Nerds,15.0,46.666666666666664,Low revenue / low margin,Low revenue / low margin,Low revenue / low margin,Low revenue / low margin,False
+SUG-FUN-75000,Fun Dip,12.0,40.0,Low revenue / low margin,Low revenue / low margin,Low revenue / low margin,Low revenue / low margin,False
