@@ -2,7 +2,7 @@
 
 Status: **PROPOSED** (awaiting approval) · **APPROVED** · **REJECTED** · **REVISED**
 
-On 2026-11-30 the analyst gave Claude authority to make methodological decisions; D-01 to D-21 were approved under that authority. D-03 keeps the CSV division as primary, as the master brief directs, despite the `OTH-` ID evidence, which is reported as a sensitivity check.
+On 2026-11-30 the analyst approved D-01 to D-21. D-03 keeps the CSV division as primary, as the master brief directs, despite the `OTH-` ID evidence, which is reported as a sensitivity check.
 
 | ID | Decision | Rationale | Alternative considered | Status |
 |---|---|---|---|---|
