@@ -45,6 +45,8 @@ def run_all() -> dict[str, pd.DataFrame]:
     results = {}
     for name, q in load_queries().items():
         results[name] = con.execute(q).df()
+        num = results[name].select_dtypes("float").columns
+        results[name][num] = results[name][num].round(6)   # stable files across runs
         if not name.startswith("q14b"):     # duplicate groups contain order keys; kept local
             results[name].to_csv(OUT / f"{name}.csv", index=False)
     return results
