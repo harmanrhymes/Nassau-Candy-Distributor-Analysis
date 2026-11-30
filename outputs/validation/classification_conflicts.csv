@@ -1,0 +1,2 @@
+product_id,product_name,division,reference_division,factory,rows,sales,gross_profit,product_id_prefix,resolution
+OTH-FIZ-56000,Fizzy Lifting Drinks,Sugar,Other,Sugar Shack,6,78.75,47.25,OTH,CSV division retained as primary; reference used in sensitivity (D-03)

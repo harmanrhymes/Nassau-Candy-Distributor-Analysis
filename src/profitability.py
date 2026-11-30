@@ -31,7 +31,8 @@ def product_table(df: pd.DataFrame, company: pd.DataFrame | None = None,
     """
     company = df if company is None else company
     t = summarize(df, PRODUCT_KEYS)
-    t["order_id_keys"] = t["product_id"].map(df.groupby("product_id")["order_id"].nunique())
+    if "order_id" in df:
+        t["order_id_keys"] = t["product_id"].map(df.groupby("product_id")["order_id"].nunique())
     t = add_contribution(t)  # share of selected portfolio
     comp_tot = summarize(company).iloc[0]
     t = add_contribution(t, {k: comp_tot[k] for k in ["revenue", "gross_profit", "cost", "units"]},

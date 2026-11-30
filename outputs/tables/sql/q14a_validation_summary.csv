@@ -1,0 +1,2 @@
+records,unique_row_ids,order_id_keys,customer_ids,products,invalid_financial_rows,reconciliation_failures,duplicate_candidates,order_id_year_mismatch
+10194,10194,8549,5044,15,0.0,0.0,313.0,10194.0

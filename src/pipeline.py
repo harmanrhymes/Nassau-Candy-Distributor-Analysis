@@ -66,7 +66,12 @@ def run() -> dict:
     data_dictionary(df).to_csv(VALID / "data_dictionary.csv", index=False)
     classification_conflicts(df).to_csv(VALID / "classification_conflicts.csv", index=False)
     product_factory_resolved(df).to_csv(config.REFERENCE_DIR / "product_factory_resolved.csv", index=False)
-    pd.read_csv(VALID / "preliminary_verification.csv") if (VALID / "preliminary_verification.csv").exists() else None
+    from src.data_validation import compare_to_brief, run_checks
+    observed, _ = run_checks(raw)
+    dq = compare_to_brief(observed).merge(observed, left_on="metric", right_index=True,
+                                          how="outer", suffixes=("", "_full"))
+    dq["observed"] = dq["observed"].fillna(dq["observed_full"])
+    dq.drop(columns="observed_full").to_csv(VALID / "data_quality_summary.csv", index=False)
     # De-identified fact table for the dashboard (D-12): no customer, city or postal code
     fact_keys = ["order_date", "order_month", "order_year", "product_id", "product_name",
                  "division", "reference_division", "factory", "latitude", "longitude",

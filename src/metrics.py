@@ -36,10 +36,12 @@ def add_ratios(t: pd.DataFrame) -> pd.DataFrame:
 def summarize(df: pd.DataFrame, by: str | list[str] | None = None) -> pd.DataFrame:
     """KPIs 1-5, 8-10 at any aggregation level (None = company total, one row)."""
     agg = {k: (v, "sum") for k, v in SUM_COLS.items()}
-    agg["records"] = ("row_id", "size") if "row_id" in df else ("sales", "size")
+    # Works on transactions (one row = one record) or on the pre-aggregated
+    # dashboard fact table, which carries a `records` count column.
+    agg["records"] = ("records", "sum") if "records" in df else ("sales", "size")
     if by is None:
         t = pd.DataFrame({k: [df[v].sum()] for k, v in SUM_COLS.items()})
-        t["records"] = len(df)
+        t["records"] = df["records"].sum() if "records" in df else len(df)
     else:
         t = df.groupby(by, observed=True, dropna=False).agg(**agg).reset_index()
     return add_ratios(t)

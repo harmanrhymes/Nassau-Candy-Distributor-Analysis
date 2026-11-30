@@ -1,0 +1,15 @@
+step,stage,rule,rows_before,rows_affected,rows_after,action
+1,standardise,Trim and collapse whitespace in text fields,10194,0,10194,modified
+2,financial validity,Sales missing or <= 0,10194,0,10194,removed
+3,financial validity,Units missing or <= 0,10194,0,10194,removed
+4,financial validity,Cost missing or < 0,10194,0,10194,removed
+5,financial validity,Gross Profit missing,10194,0,10194,removed
+6,financial validity,|Sales - Cost - Gross Profit| > 0.01,10194,0,10194,removed
+7,financial validity,Order Date missing/unparseable,10194,0,10194,removed
+8,financial validity,"Negative gross profit (retained, flagged)",10194,0,10194,flagged
+9,duplicates,Rows identical to an earlier row except Row ID (excess copies),10194,313,10194,flagged
+10,dates,Order ID year differs from Order Date year (not corrected),10194,10194,10194,flagged
+11,dates,"Ship Date quarantined from all analysis (delays 904-1,642 days)",10194,10194,10194,flagged
+12,geography,US 4-digit ZIP left-padded to 5 digits (raw value kept),10194,449,10194,modified
+13,reference,Rows without a factory mapping,10194,0,10194,flagged
+14,reference,Division differs from reference mapping (CSV division kept),10194,6,10194,flagged

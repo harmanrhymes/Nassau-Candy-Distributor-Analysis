@@ -3,10 +3,13 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .ipynb_checkpoints/
-# Raw and processed transaction data contain customer identifiers: never commit
+# Raw and row-level data contain customer identifiers: never commit (D-12)
 data/raw/*
 !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
-outputs/validation/*.csv
+!data/processed/dashboard_fact.csv
+outputs/validation/duplicate_candidates.csv
+outputs/validation/date_anomalies.csv
+outputs/tables/sql/q14b_duplicate_groups.csv
 .streamlit/secrets.toml

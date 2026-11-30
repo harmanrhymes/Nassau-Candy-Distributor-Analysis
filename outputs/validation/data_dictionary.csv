@@ -1,0 +1,41 @@
+column,dtype,non_null,distinct,description
+row_id,int64,10194,10194,Unique row identifier (raw: Row ID)
+order_id,str,10194,8549,Customer-product key Country-Year-CustomerID-ProductID; NOT a unique order (D-15)
+order_date,datetime64[us],10194,717,"Order date, parsed DD-MM-YYYY; basis of all time analysis"
+ship_date,datetime64[us],10194,1338,"Ship date, QUARANTINED: 904-1,642 days after order (D-04)"
+ship_mode,str,10194,4,Shipping method (descriptive only)
+customer_id,str,10194,5044,"Customer identifier; behaves like an order/basket number (D-16). Personal identifier, not for publication"
+country_region,str,10194,2,Customer country
+city,str,10194,542,Customer city
+state_province,str,10194,59,Customer state/province
+postal_code,str,10194,654,Raw postal code as text (leading zeros may be lost)
+division,str,10194,3,"Product division as recorded in the CSV (primary, D-03)"
+region,str,10194,4,Customer sales region
+product_id,str,10194,15,Product identifier (primary key)
+product_name,str,10194,15,Product name (whitespace standardised)
+sales,float64,10194,88,"Recorded sales revenue (currency units, D-05)"
+units,int64,10194,14,Quantity sold
+gross_profit,float64,10194,121,Sales minus recorded manufacturing cost
+cost,float64,10194,95,Recorded manufacturing cost
+duplicate_group_size,int64,10194,3,Rows sharing every field except Row ID
+is_duplicate_candidate,bool,10194,2,True for the 2nd+ copy in a duplicate group (D-02)
+order_id_country_code,str,10194,2,Country code embedded in Order ID
+order_id_year,Int64,10194,4,"Year embedded in Order ID (inconsistent, D-21)"
+order_id_number,str,10194,5044,Numeric segment of Order ID (equals Customer ID)
+order_id_embeds_customer_product,bool,10194,1,Order ID segments equal Customer ID and Product ID
+order_id_year_mismatch,boolean,10194,1,Order ID year differs from Order Date year
+ship_delay_days,int64,10194,28,Ship Date minus Order Date (quarantined)
+ship_date_quarantined,bool,10194,1,Always True: ship date excluded from analysis
+postal_code_clean,str,10194,654,Postal code with 4-digit US ZIPs left-padded (D-17)
+postal_code_repaired,bool,10194,2,True where padding was applied
+reference_division,str,10194,3,Division from the supplied product-factory mapping
+factory,str,10194,5,Associated factory from the supplied mapping
+latitude,float64,10194,5,Factory latitude
+longitude,float64,10194,5,Factory longitude
+division_conflict,bool,10194,2,CSV division differs from reference division
+price_per_unit,float64,10194,13,sales / units
+cost_per_unit,float64,10194,19,cost / units
+gross_margin_pct,float64,10194,17,Row-level 100 x gross_profit / sales (never averaged)
+order_year,int32,10194,2,Calendar year of order_date
+order_quarter,str,10194,8,Calendar quarter of order_date
+order_month,datetime64[us],10194,24,First day of order_date month

@@ -1,0 +1,16 @@
+product_id,product_name,distinct_prices,distinct_unit_costs
+CHO-FUD-51000,Wonka Bar - Fudge Mallows,1,1
+CHO-MIL-31000,Wonka Bar - Milk Chocolate,1,1
+CHO-NUT-13000,Wonka Bar - Nutty Crunch Surprise,1,1
+CHO-SCR-58000,Wonka Bar -Scrumdiddlyumptious,1,1
+CHO-TRI-54000,Wonka Bar - Triple Dazzle Caramel,1,1
+OTH-FIZ-56000,Fizzy Lifting Drinks,1,1
+OTH-GUM-21000,Wonka Gum,1,1
+OTH-KAZ-38000,Kazookles,1,1
+OTH-LIC-15000,Lickable Wallpaper,1,1
+SUG-EVE-47000,Everlasting Gobstopper,1,1
+SUG-FUN-75000,Fun Dip,1,1
+SUG-HAI-55000,Hair Toffee,1,1
+SUG-LAF-25000,Laffy Taffy,1,1
+SUG-NER-92000,Nerds,1,1
+SUG-SWE-91000,SweeTARTS,1,1

@@ -1,0 +1,13 @@
+,passed
+raw_file_unchanged,True
+row_count_preserved,True
+row_ids_unique,True
+gp_equals_sales_minus_cost,True
+products_reconcile,True
+divisions_reconcile,True
+factories_reconcile,True
+fact_table_reconciles,True
+mix_rate_reconciles,True
+monthly_mix_rate_reconciles,True
+all_prices_constant,True
+all_unit_costs_constant,True

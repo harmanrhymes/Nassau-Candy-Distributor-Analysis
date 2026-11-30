@@ -25,7 +25,8 @@ def factory_table(df: pd.DataFrame) -> pd.DataFrame:
 
 def geography_table(df: pd.DataFrame, level: str = "region") -> pd.DataFrame:
     t = add_contribution(summarize(df, level))
-    t["customer_ids"] = t[level].map(df.groupby(level)["customer_id"].nunique())
+    if "customer_id" in df:
+        t["customer_ids"] = t[level].map(df.groupby(level)["customer_id"].nunique())
     choc = df[df["division"] == "Chocolate"].groupby(level)["sales"].sum()
     t["chocolate_revenue_share_pct"] = 100 * t[level].map(choc).fillna(0) / t["revenue"]
     return t.sort_values("revenue", ascending=False).reset_index(drop=True)
