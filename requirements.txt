@@ -1,0 +1,6 @@
+# Phase 0-1 (installed and verified in .venv)
+pandas==3.1.1
+numpy==2.5.5
+pytest==9.2.0
+# Added in later phases once installed and tested:
+# duckdb, plotly, streamlit, jupyter, scipy, python-docx
