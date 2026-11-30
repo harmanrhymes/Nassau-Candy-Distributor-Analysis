@@ -162,5 +162,12 @@
     "gross_profit_change": 452.68425147344533,
     "margin_pct": 65.90521063679917,
     "scn_margin_pct": 66.22448885775701
+  },
+  "data_quality": {
+    "ship_delay_min_days": 904,
+    "ship_delay_max_days": 1642,
+    "customer_ids_single_order_date": 5023,
+    "postal_codes_repaired": 449,
+    "order_id_keys": 8549
   }
 }

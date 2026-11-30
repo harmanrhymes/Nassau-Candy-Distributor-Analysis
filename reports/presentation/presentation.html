@@ -1,0 +1,131 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Nassau Candy Profitability</title><style>
+:root{--ink:#191919;--muted:#666;--accent:#257de0;--bg:#ffffff;--rule:#e6e6e6}
+@page{size:1280px 720px;margin:0}
+body{margin:0;background:#888;font-family:'Segoe UI',Helvetica,Arial,sans-serif;color:var(--ink)}
+section{width:1280px;height:720px;box-sizing:border-box;padding:56px 72px;background:var(--bg);margin:0 auto 24px;
+ page-break-after:always;display:flex;flex-direction:column;overflow:hidden;position:relative}
+section:first-child{justify-content:center;background:linear-gradient(135deg,#0e3d7e,#257de0);color:#fff}
+section:first-child h1{font-size:54px;color:#fff;border:0}
+section:first-child h2{color:#cce3fd;font-size:32px}
+h1{font-size:38px;margin:0 0 20px;padding-bottom:12px;border-bottom:3px solid var(--accent)}
+h2{margin:0 0 12px}
+li,p,td,th{font-size:22px;line-height:1.45}
+ul{margin:4px 0}
+table{border-collapse:collapse;margin:8px 0;width:100%}
+th,td{border-bottom:1px solid var(--rule);padding:8px 12px;text-align:left}
+th{color:var(--muted);font-weight:600}
+img{max-height:470px;max-width:100%;object-fit:contain;align-self:center}
+section p:last-child{color:var(--muted);font-size:20px}
+.num{position:absolute;bottom:18px;right:32px;font-size:14px;color:var(--muted)}
+@media print{body{background:none}section{margin:0}}
+</style></head><body>
+<section><h1>Product Line Profitability &amp; Margin Performance</h1>
+<h2>Nassau Candy Distributor</h2>
+<p>Harmandeep Singh · Unified Mentor industry project · November 2026</p><div class='num'>1 / 10</div></section>
+<section><h1>The business question</h1>
+<ul>
+<li>Revenue and volume can hide weak economics</li>
+<li>Management lacks visibility into:<ul>
+<li>which product lines deliver the highest gross margin</li>
+<li>whether high-sales products are actually profitable</li>
+<li>how profitability differs by division</li>
+<li>which products are margin risks</li>
+</ul>
+</li>
+<li>Goal: replace intuition with verified, reproducible evidence</li>
+</ul><div class='num'>2 / 10</div></section>
+<section><h1>Data and how it was validated</h1>
+<ul>
+<li>10,194 transaction rows · 15 products · 3 divisions · Jan 2024 – Dec 2025</li>
+<li>All 32 preliminary figures reproduced. Every row reconciles: Sales − Cost = Gross Profit</li>
+<li>Issues found and handled, not hidden:<ul>
+<li>313 possible duplicate rows → kept, flagged, sensitivity-tested (margin 65.91% → 65.86%)</li>
+<li>Ship dates 904–1,642 days after order → quarantined (no logistics claims)</li>
+<li>Order ID = customer + product key, not an order</li>
+<li>Fizzy Lifting Drinks: Sugar (CSV) vs Other (mapping)</li>
+</ul>
+</li>
+<li>Python pipeline, DuckDB SQL cross-check, 83 automated tests</li>
+</ul><div class='num'>3 / 10</div></section>
+<section><h1>Headline numbers</h1>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Revenue</th>
+<th style="text-align: right;">Gross profit</th>
+<th style="text-align: right;">Gross margin</th>
+<th style="text-align: right;">GP per unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">141,783.63</td>
+<td style="text-align: right;">93,442.80</td>
+<td style="text-align: right;">65.91%</td>
+<td style="text-align: right;">2.42</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Revenue +44.64% and gross profit +44.93% (2025 vs 2024)</li>
+<li>Values in <em>currency units</em>: the currency is not stated in the data</li>
+<li>Gross profit = sales − manufacturing cost (not net profit)</li>
+</ul><div class='num'>4 / 10</div></section>
+<section><h1>Who makes the profit?</h1>
+<p><img alt="" src="../../outputs/charts/fig03_product_gross_profit.png" /></p>
+<p>Five Wonka Bars = 95.06% of gross profit. Revenue leader Triple Dazzle Caramel ranks only #2 on profit.</p><div class='num'>5 / 10</div></section>
+<section><h1>Profitability matrix</h1>
+<p><img alt="" src="../../outputs/charts/fig04_profitability_matrix.png" /></p>
+<p>Kazookles: 7.69% margin (critical). Lickable Wallpaper: 50% margin on the highest unit cost.</p><div class='num'>6 / 10</div></section>
+<section><h1>Concentration: tested, not assumed</h1>
+<p><img alt="" src="../../outputs/charts/fig06_pareto_gross_profit.png" /></p>
+<p>5 of 15 products reach 80% of profit (95.06%). HHI 0.183 ≈ 5.5 equal products. Chocolate = 95.06%.</p><div class='num'>7 / 10</div></section>
+<section><h1>Why does margin move? Mix, not price</h1>
+<p><img alt="" src="../../outputs/charts/fig08_mix_effect.png" /></p>
+<p>Prices and unit costs never change → product volatility = 0. The +0.13 pp change in 2025 is 100% mix.</p><div class='num'>8 / 10</div></section>
+<section><h1>Recommendations (proposals for investigation)</h1>
+<table>
+<thead>
+<tr>
+<th>Theme</th>
+<th>Action</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Protect</td>
+<td>Safeguard supply and pricing of the 5 chocolate bars</td>
+<td>Strong</td>
+</tr>
+<tr>
+<td>Review</td>
+<td>Reprice or re-cost Kazookles (30% margin needs +31.87% price or −24.17% cost)</td>
+<td>Strong</td>
+</tr>
+<tr>
+<td>Improve</td>
+<td>Negotiate Lickable Wallpaper's unit cost (up to ~1,250 GP)</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>Develop</td>
+<td>Growth tests for high-margin sugar lines</td>
+<td>Weak</td>
+</tr>
+<tr>
+<td>Diversify</td>
+<td>Monitor dependence on one family and two factories</td>
+<td>Strong</td>
+</tr>
+</tbody>
+</table><div class='num'>9 / 10</div></section>
+<section><h1>Limits and next steps</h1>
+<ul>
+<li>Gross profit only: no freight, selling or overhead costs</li>
+<li>No price variation or promotion data → no elasticity claims</li>
+<li>Low sales ≠ low demand (coverage and inventory unknown)</li>
+<li>Next: operating costs → contribution margin; price tests; reliable order and shipment keys</li>
+<li>Dashboard: 10 pages, filters, what-if simulator: <code>streamlit run dashboard/app.py</code></li>
+</ul><div class='num'>10 / 10</div></section>
+</body></html>

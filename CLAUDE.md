@@ -22,3 +22,7 @@ Project: Product Line Profitability & Margin Performance Analysis, Nassau Candy 
 ## Commands (Linux/macOS; Windows equivalents in README.md)
 - Tests: `.venv/bin/python -m pytest -q`
 - Data audit: `.venv/bin/python -m src.data_validation`
+- Full pipeline: `.venv/bin/python -m src.pipeline` → SQL: `-m src.sql_runner` → figures: `-m src.report_figures`
+- Notebooks: `.venv/bin/python -m src.build_notebooks` · Dashboard: `.venv/bin/streamlit run dashboard/app.py`
+- Number tracing for any report: `.venv/bin/python -m src.number_trace <file.md>`
+- Report exports: pandoc (DOCX), then `node reports/render_pdf.js <html> <pdf> [a4|slides]` (PDF)

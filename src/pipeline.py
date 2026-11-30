@@ -91,6 +91,8 @@ def run() -> dict:
             t[f"{c}_growth_pct"] = [np.nan] + [growth_pct(a, b) for a, b in
                                                zip(t[c].iloc[1:], t[c].iloc[:-1])]
         t["margin_change_pp"] = t["gross_margin_pct"].diff()
+    quarterly["share_of_year_revenue_pct"] = 100 * quarterly["revenue"] / quarterly.groupby(
+        quarterly["order_quarter"].str[:4])["revenue"].transform("sum")
     monthly["month_of_year"] = monthly["order_month"].dt.month
     yoy_month = monthly.pivot_table(index="month_of_year", columns=monthly["order_month"].dt.year,
                                     values=["revenue", "gross_profit"])
@@ -219,6 +221,11 @@ def run() -> dict:
                        "revenue_rank_changes": int(dsens["revenue_rank_changed"].sum()),
                        "margin_excl_pct": float(dup_company.iloc[1]["gross_margin_pct"])},
         "mix_shift_20pct": mix_s,
+        "data_quality": {"ship_delay_min_days": int(df["ship_delay_days"].min()),
+                         "ship_delay_max_days": int(df["ship_delay_days"].max()),
+                         "customer_ids_single_order_date": int((df.groupby("customer_id")["order_date"].nunique() == 1).sum()),
+                         "postal_codes_repaired": int(df["postal_code_repaired"].sum()),
+                         "order_id_keys": int(df["order_id"].nunique())},
     }
     (TABLES / "key_figures.json").write_text(json.dumps(kf, indent=2, default=str))
     return kf
